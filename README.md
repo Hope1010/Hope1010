@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <!--
 **Hope1010/Hope1010** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -14,3 +12,5 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+<img alt="Hmm" src="https://github.com/Hope1010/Hope1010/blob/main/ConfusedThinkingbyBichiMao.gif?raw=true" width="100%">
